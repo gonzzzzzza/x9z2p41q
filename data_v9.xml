@@ -96160,12 +96160,6 @@
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6ea6de327b9d5c133c488f44a4d46dd?w=400"/>
     <category>Animación</category>
   </programme>
-  <programme start="20261130055912 -0300" stop="20261130074853 -0300" channel="ENT.CHANNEL">
-    <title>El ilusionista</title>
-    <desc>En la Viena de 1900, el misterioso Eisenheim cautiva al público con sus espectáculos de magia e ilusionismo. Sus poderes sobrenaturales llegan a los oídos del príncipe heredero Leopold, un hombre pragmático que acude a su espectáculo con incredulidad, acompañado de su prometid...</desc>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3e10c40dc53d22d13e88e7a4387a4834?w=400"/>
-    <category>Fantasía</category>
-  </programme>
   <programme start="20261130074853 -0300" stop="20261130093514 -0300" channel="ENT.CHANNEL">
     <title>Contagio</title>
     <desc>De repente, sin saber cuál es su origen, aunque todo hace sospechar que comienza con el viaje de una norteamericana a un casino de Hong Kong, un virus mortal comienza a propagarse por todo el mundo. En pocos días, la enfermedad empieza a diezmar a la población. El contagio se...</desc>
@@ -97256,12 +97250,6 @@
     <desc>Este thriller romántico y sobrenatural cuenta la historia de una adolescente que vive en un mundo en el que los vivos y los muertos conviven tras la ruptura de la barrera entre ambas realidades. Tras años de tranquila convivencia, una de estas presencias fantasmales amenazará...</desc>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9d80a5ae8e11b180e6e3349cdc9debfb?w=400"/>
     <category>Suspense</category>
-  </programme>
-  <programme start="20261130055841 -0300" stop="20261130072755 -0300" channel="ENT.COMEDY">
-    <title>Madagascar 3: Los Fugitivos</title>
-    <desc>Alex el león, Marty la cebra, Melman la jirafa y Gloria la hipopótamo están decididos a regresar como sea al Zoológico de Central Park en Nueva York. Tras abandonar África, toman un desvío y emergen, literalmente, en Europa, persiguiendo a los pingüinos y chimpancés que se las...</desc>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7c42e9ae9afae67adc81f7a80b52f471?w=400"/>
-    <category>Animación</category>
   </programme>
   <programme start="20261130072755 -0300" stop="20261130090042 -0300" channel="ENT.COMEDY">
     <title>Super Mario Bros. La película</title>
@@ -99158,7 +99146,7 @@
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e6689f755116e427222264237ed50fb7?w=400"/>
     <category>Ciencia ficción</category>
   </programme>
-  <programme start="20261130071919 -0300" stop="20261130090153 -0300" channel="ENT.CLASSIC">
+  <programme start="20261130072406 -0300" stop="20261130090153 -0300" channel="ENT.CLASSIC">
     <title>La nana mágica: Nanny McPhee</title>
     <desc>Los siete hermanos Brown, los niños más traviesos del mundo, acaban de perder a su madre, y para su agobiado padre cuidar de ellos y trabajar en la funeraria local es más de lo que puede soportar. Para colmo, su tía Adelaide, una mujer autoritaria e insensible que les presta a...</desc>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0dac1efa2636aec2aa7e4f1b34b101dd?w=400"/>
