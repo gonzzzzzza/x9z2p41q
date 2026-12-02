@@ -29,6 +29,8 @@ jobs:
             "https://gonza.alwaysdata.net/epg-mvshub/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-vivo/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-360tv/index.php?action=generar_epg"
+            "https://gonza.alwaysdata.net/epg-merge/index.php?action=generar_epg&guia=fast"
+            "https://gonza.alwaysdata.net/epg-merge/index.php?action=generar_epg&guia=epg"
           )
 
           failed_list=""
