@@ -455,7 +455,7 @@ def generar_epg():
         {"s": "191500", "e": "000000", "t": "DShow", "g": "Entretenimiento", "d": "Un espacio que incluye shows, entrevistas exclusivas, programas en vivo, acceso a los mejores eventos y mucho más.", "i": "https://i.imgur.com/xvspa9a.png"}
     ]
 
-    for d in range(3):
+    for d in range(7):
         for p in prog_rafaela:
             inicio_dia = inicio_dinamico + datetime.timedelta(days=d)
             st = inicio_dia.replace(hour=int(p["s"][:2]), minute=int(p["s"][2:4]), second=int(p["s"][4:]))
@@ -471,7 +471,7 @@ def generar_epg():
             lines.append(f'    <category>{clean_text(p["g"])}</category>')
             lines.append(f'  </programme>')
 
-    for d in range(3):
+    for d in range(7):
         for p in prog_dshow:
             inicio_dia = inicio_dinamico + datetime.timedelta(days=d)
             st = inicio_dia.replace(hour=int(p["s"][:2]), minute=int(p["s"][2:4]), second=int(p["s"][4:]))
