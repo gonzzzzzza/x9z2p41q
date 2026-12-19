@@ -34,7 +34,6 @@ jobs:
             "https://gonza.alwaysdata.net/epg-vivo/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-hallo/generar.php"
             "https://gonza.alwaysdata.net/epg-merge/index.php?action=generar_epg&guia=epg"
-            "https://gonza.alwaysdata.net/epg-reportv/index.php?action=generar_epg"
           )
 
           failed_list=""
@@ -65,7 +64,6 @@ jobs:
             fi
           done
 
-          # mi.tv: la guía se arma por tramos, se repite hasta que termina
           mitv="https://gonza.alwaysdata.net/epg-mitv/index.php?action=generar_epg"
           mitv_ok=0
           for i in $(seq 1 100); do
@@ -80,7 +78,6 @@ jobs:
             failed_list="${failed_list}- ${mitv}\n"
           fi
 
-          # Playme: una llamada arma la guía de los canales elegidos; si queda a medias se repite hasta que termina
           playme="https://gonza.alwaysdata.net/epg-playme/index.php?action=generar_epg"
           playme_ok=0
           for i in $(seq 1 10); do
@@ -93,6 +90,20 @@ jobs:
           if [ "$playme_ok" -ne 1 ]; then
             echo "::error::Falló $playme"
             failed_list="${failed_list}- ${playme}\n"
+          fi
+
+          reportv="https://gonza.alwaysdata.net/epg-reportv/index.php?action=generar_epg"
+          reportv_ok=0
+          for i in $(seq 1 60); do
+            res=$(curl -sS -L --max-time 120 "$reportv") || res=""
+            echo "ReporTV tramo $i: $(echo "$res" | head -c 150)"
+            if echo "$res" | grep -qE '"estado":"(fin|vigente)"'; then reportv_ok=1; break; fi
+            if echo "$res" | grep -q '"estado":"pausado"'; then break; fi
+            sleep 3
+          done
+          if [ "$reportv_ok" -ne 1 ]; then
+            echo "::error::Falló $reportv"
+            failed_list="${failed_list}- ${reportv}\n"
           fi
 
           {
