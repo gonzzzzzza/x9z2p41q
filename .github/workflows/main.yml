@@ -26,6 +26,7 @@ jobs:
         run: |
           urls=(
             "https://gonza.alwaysdata.net/epg-movistar/index.php?action=generar_epg"
+            "https://gonza.alwaysdata.net/epg-tigo/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-mitv/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-mvshub/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-360tv/index.php?action=generar_epg"
