@@ -34,6 +34,7 @@ jobs:
             "https://gonza.alwaysdata.net/epg-playme/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-vivo/index.php?action=generar_epg"
             "https://gonza.alwaysdata.net/epg-hallo/generar.php"
+            "https://gonza.alwaysdata.net/epg-40mediagroup/generar.php"
             "https://gonza.alwaysdata.net/epg-merge/index.php?action=generar_epg&guia=epg"
             "https://gonza.alwaysdata.net/epg-sensa/index.php?action=generar_epg"
           )
